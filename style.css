@@ -8,3 +8,5 @@ body{font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif}header{backgr
 @media print{body.print-quote main *{visibility:hidden}body.print-quote .quote-paper,body.print-quote .quote-paper *{visibility:visible}body.print-quote .quote-paper{position:absolute;left:0;top:0;width:100%;margin:0;box-shadow:none}body.print-quote .quote-paper button{display:none}}
 
 .cert-logo{max-width:110px;max-height:90px;object-fit:contain;margin:0 auto 18px}.cert-seal{font-size:12px;font-weight:800;letter-spacing:1px;color:#9a3412;text-transform:uppercase}.cert-signatures{display:flex;justify-content:center;gap:40px;flex-wrap:wrap;margin:36px 0}.cert-signatures>div{border-top:1px solid #0f172a;padding:10px;min-width:160px}.cert-signatures p{font-size:12px;color:#64748b}
+
+.enroll-check{display:flex;gap:12px;align-items:center;background:#fff7ed;border:1px solid #fed7aa;border-radius:14px;padding:16px;margin:16px 0;font-size:15px}.enroll-check input{flex:0 0 20px;width:20px;height:20px;margin:0;accent-color:#ea580c}.lesson .tag{margin-top:6px}
